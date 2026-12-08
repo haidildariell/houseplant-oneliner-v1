@@ -5,6 +5,8 @@ A one-line review from a Monstera, written for the make.fun bounty
 
 The entry is a single line, produced by `main.py` — a deterministic
 Python program that writes the line exactly, with no trailing newline.
+The line is built from three named parts (rival, performance, filing joke)
+and validated to a single line of 1–199 characters before it is written.
 
 https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277
 
