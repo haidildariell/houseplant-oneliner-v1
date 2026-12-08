@@ -1,7 +1,7 @@
 # Your Houseplant's One-Line Review of You
 
 A one-line review from a Monstera, written for the make.fun bounty
-"Your Houseplant's One-Line Review of You".
+"Your Houseplant's One-Line Review of You" (v2 — R2 iteration).
 
 The entry is a single line, produced by `main.py` — a deterministic
 Python program that writes the line exactly, with no trailing newline.
